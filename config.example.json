@@ -1,0 +1,14 @@
+{
+  "monthly_budget_usd": 10.0,
+  "experiment_budget_usd": 0.50,
+  "stop_mode": "after_experiment",
+  "max_output_tokens": 350,
+  "estimated_input_tokens_per_call": 2000,
+  "estimated_output_tokens_per_call": 350,
+  "safety_multiplier": 1.5,
+  "models": {
+    "GPT": {"id": "openai/gpt-5.4-mini", "input_per_million": 0, "output_per_million": 0},
+    "Claude": {"id": "anthropic/claude-haiku-4-5-20251001", "input_per_million": 0, "output_per_million": 0},
+    "Gemini": {"id": "gemini/gemini-2.5-flash", "input_per_million": 0, "output_per_million": 0}
+  }
+}

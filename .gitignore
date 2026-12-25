@@ -1,0 +1,37 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+credentials.json
+.credentials.json
+
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# databases, telemetry, exports, logs
+*.sqlite
+*.sqlite3
+*.sqlite*
+*.db
+*.db-*
+*.jsonl
+!tests/fixtures/*.jsonl
+data/
+exports/
+logs/
+*.log
+*.bak
+*.tar.gz
+
+# local settings
+config.json
+config.tmp.*
+planner-config.json
+planner-config.tmp
+tokenguard-config.json
